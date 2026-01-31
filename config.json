@@ -1,0 +1,21 @@
+{
+  "telegram": {
+    "bot_token": "YOUR_BOT_TOKEN_HERE",
+    "chat_id": "YOUR_CHAT_ID_HERE"
+  },
+  "search": {
+    "keywords": [
+      "программное обеспечение",
+      "разработка сайта",
+      "IT услуги",
+      "информационная система",
+      "1С"
+    ],
+    "price_min": 100000,
+    "price_max": 50000000
+  },
+  "monitor": {
+    "check_interval": 900,
+    "fetch_full_details": true
+  }
+}
